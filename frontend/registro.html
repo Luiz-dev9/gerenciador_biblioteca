@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Empréstimos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <h1>biblioteca comunitaria</h1>
+        <nav>
+            <li><a href="./telaInicial.html">Volta a tela inical</a></li>
+        </nav>
+    </header>
+    <form id="formEmprestimo">
+        <h1>Registro de Empréstimos</h1>
+        <label>Usuário:</label>
+        <select id="usuario"></select>
+
+        <label>Livro:</label>
+        <select id="livro"></select>
+
+        <label>Data Prevista de Devolução:</label>
+        <input type="date" id="dataDevolucao" required>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

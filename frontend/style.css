@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Kumar+One&family=Nosifer&family=Oswald:wght@200..700&display=swap');
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    font-family: "Exo 2", sans-serif;
+}
+
+header {
+    width: 100%;
+    background-color: #1e3a8a; 
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+}
+
+header nav li {
+    list-style: none;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #facc15; 
+    background-color: #445584;
+}
+
+.container {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 450px;
+    width: 100%;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3a8a;
+    font-size: 1.6rem;
+}
+
+form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 5px rgba(30, 58, 138, 0.3);
+    outline: none;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #1e3a8a;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+form button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.container {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 450px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3a8a;
+    font-size: 1.6rem;
+}
+
+form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 5px rgba(30, 58, 138, 0.3);
+    outline: none;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #1e3a8a;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+form button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+#formEmprestimo h1{
+  text-align: center;
+}
+
+#formEmprestimo select{
+    padding: 6px;
+    display: flex;
+}
+
+#formEmprestimo{
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 450px;
+    width: 100%;
+}
+
+#formEmprestimo select{
+  width: 100%;
+  border: 2px solid #2c8a1e ;
+  border-radius: 7px;
+}
+
+#dataDevolucao{
+  margin-top: 10px;
+  border: 3px solid #1e3a8a;
+}
+
+#listaEmprestimos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    margin-top: 20px;
+}
+
+.emprestimo {
+    background-color: #f9f9f9;
+    color: black;
+    border-left: 5px solid #0d2ad3; 
+    padding: 15px 20px;
+    padding-left: 150px;
+    padding-right: 150px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.emprestimo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.emprestimo strong {
+    font-size: 1.1em;
+    color: #1f2937; 
+}
+
+.emprestimo button {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.emprestimo button:hover {
+    background-color: #dc2626;
+}
+
+.emprestimo span, .emprestimo br {
+    margin-top: 3px;
+}
+.conteudo {
+    text-align: center;
+    padding: 20px;
+}
+
+.conteudo h2{
+    margin-bottom: 10px;
+    font-size: 1.9rem;
+    color: #0d2ad3;
+}
+
+.conteudo p{
+    font-size: 1rem;           
+    line-height: 1.6;      
+    color: #333;             
+    text-align: justify;      
+    margin-bottom: 1rem;     
+    padding: 0 10px;   
+}
+
+h3 {
+    margin-top: 20px;
+    font-size: 1.8rem;
+    color: #1e293b; 
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.caixa {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px; 
+    margin-top: 20px;
+}
+
+.caixa h3 {
+    font-size: 1.5rem;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.card {
+    background: linear-gradient(145deg, #ffffff, #f9fafb); 
+    border-radius: 16px;
+    border: 1px solid #e5e7eb; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+    padding: 40px 25px;
+    width: 300px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card p {
+    font-size: 1rem;
+    text-align: left;
+    color: #475569;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.card h3 {
+    text-align: center;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb; 
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.card button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+.card a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
